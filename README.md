@@ -1,5 +1,5 @@
 # AS-Obs-notes
-Synchronisation of Obsidian notes during my Computer Science course
+Synchronization of Obsidian notes during my Computer Science course
 
 
 
