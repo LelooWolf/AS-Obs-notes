@@ -3,3 +3,5 @@
 
 > [!NOTE] What is stage?
 > git stage, and git add are the same command
+
+
